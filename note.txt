@@ -1,0 +1,30 @@
+WHAT IS REACT?
+REACT is a javascript library for building user interfaces.
+It was developed by FACEBOOK (META), it focuses on creating component-based, re-usable UI elements.
+-Component-based : UI is broken into reusable pieces.
+React uses a virtual DOM for efficient rendering and updating of UI.
+-Encourages reusability and declarative programming.
+
+
+WHAT IS TYPESCRIPT?
+Typescript is a superset of javascript that adds static typing and advanced tooling.
+
+BENEFITS OF USING TSC WITH REACT
+-Type safety: Prevents runtime errors by catching errors during development (compile time) instead of runtime.
+- Better developer experience and IDE Support : Autocomplete, Intellisense and easier refactoring
+-Scalability: Large projects are easier to maintain with clear type definitions.
+-Self-documenting code : clearer contracts for components via Types/interfaces. Types/Interfaces serve as built-in documentation.
+
+
+Difference Between JSX AND TSX
+Language : JSX uses JS+XML while TSX uses TS + XML
+Typing : JSX is dynamic while TSX is static
+Error Detection : JSX detects errors on Runtime while TSX detects errors on compile-time
+Use Case : JSX is used to build quick prototyping while TSX- scalable, type- safe apps.
+
+SETTING UP A REACT + TYPESCRIPT PROJECT USING VITE
+step 1.
+INSTALL VITE : npm create vite@latest
+
+components
+are javascript functions that controls a user interface
